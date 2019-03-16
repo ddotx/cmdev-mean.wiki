@@ -1,0 +1,1 @@
+`mongorestore -d db_name -c collection_name /path/file.bson`
